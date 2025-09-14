@@ -13,7 +13,7 @@ source:
   sha256: 8cc288ba0f234eedb20ac791c89e18bde15e1f690ce34a303ff91a45d7f84e2e
 
 build:
-  number: 4
+  number: 5
   skip: true  # [win32]
   rpaths:
     - lib/R/lib/
